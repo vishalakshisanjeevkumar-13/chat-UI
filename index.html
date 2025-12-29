@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chat UI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-100 flex items-center justify-center min-h-screen">
+
+  <!-- CHAT CONTAINER -->
+  <div class="w-full max-w-md bg-white rounded-2xl shadow-xl overflow-hidden">
+
+    <!-- HEADER -->
+    <div class="flex items-center gap-4 p-4 bg-indigo-600 text-white">
+      <img src="https://i.pravatar.cc/40" class="rounded-full" alt="user">
+      <div>
+        <h2 class="font-semibold">Alex</h2>
+        <p class="text-xs text-indigo-200">Online</p>
+      </div>
+    </div>
+
+    <!-- MESSAGES -->
+    <div class="p-4 space-y-4 h-[420px] overflow-y-auto bg-slate-50">
+
+      <!-- RECEIVED -->
+      <div class="flex items-end gap-2">
+        <img src="https://i.pravatar.cc/32?img=3" class="rounded-full" alt="">
+        <div class="bg-white p-3 rounded-2xl rounded-bl-none shadow text-sm max-w-[75%]">
+          Hi 👋 How are you?
+        </div>
+      </div>
+
+      <!-- SENT -->
+      <div class="flex justify-end">
+        <div class="bg-indigo-600 text-white p-3 rounded-2xl rounded-br-none text-sm max-w-[75%]">
+          I'm good 😊 What about you?
+        </div>
+      </div>
+
+      <!-- RECEIVED -->
+      <div class="flex items-end gap-2">
+        <img src="https://i.pravatar.cc/32?img=3" class="rounded-full" alt="">
+        <div class="bg-white p-3 rounded-2xl rounded-bl-none shadow text-sm max-w-[75%]">
+          Doing great! Working on a new project 🚀
+        </div>
+      </div>
+
+      <!-- SENT -->
+      <div class="flex justify-end">
+        <div class="bg-indigo-600 text-white p-3 rounded-2xl rounded-br-none text-sm max-w-[75%]">
+          Sounds awesome! Good luck 💪
+        </div>
+      </div>
+
+    </div>
+
+    <!-- INPUT BAR -->
+    <div class="p-4 bg-white flex items-center gap-3 border-t">
+      <input 
+        type="text" 
+        placeholder="Type a message..."
+        class="flex-1 px-4 py-2 rounded-full border focus:outline-none focus:ring-2 focus:ring-indigo-500"
+      >
+      <button class="bg-indigo-600 text-white px-4 py-2 rounded-full hover:bg-indigo-700">
+        Send
+      </button>
+    </div>
+
+  </div>
+
+</body>
+</html>
